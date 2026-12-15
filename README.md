@@ -1,58 +1,81 @@
-﻿# MadiVerse_Global_HelathTech
+# MADIVERSE × QMI — Global HealthTech & Scientific Research
 
- # MADIverse — Healthcare, AI & Deep Research Ecosystem
+A long-horizon learning, research and engineering initiative exploring responsible technology for healthcare, scientific discovery and access to care.
 
-MADIverse is a long-term technology and research initiative focused on building an integrated ecosystem combining Global Healthcare, Artificial Intelligence, Medical Science, Biotechnology, Robotics, Nanotechnology, and Quantum Computing.
+**Founder / learner:** Darshit Devmurari  
+**Repository:** `CodeWithDarshit/MadiVerse_Global_HelathTech`
 
-This repository documents my learning journey, engineering experiments, software development projects, research explorations, and practical prototypes as I work toward the MADIverse vision.
+## Purpose
 
-## Mission
+This repository is the version-controlled workspace for the MADIVERSE vision and QMI (Quantum MedIntelligence) scientific-AI track. It contains learning exercises, reproducible experiments, software prototypes, research notes, technical documentation and product-planning artifacts.
 
-To explore and develop technology-driven solutions that can improve healthcare accessibility, medical research, patient support, and advanced scientific innovation.
+This is an early-stage independent initiative—not an operating hospital, licensed medical service, validated medical device, pharmaceutical manufacturer or established research institution.
 
-## Core Research & Development Areas
+## Mission and domains
 
-- **Healthcare Technology:** Healthcare platforms, hospital management systems, digital health solutions, and patient support.
-- **Artificial Intelligence:** Machine Learning, Deep Learning, Medical AI, and intelligent assistants.
-- **Medical Science:** Human biology, anatomy, physiology, neuroscience, and medical research foundations.
-- **Biotechnology:** Genetics, molecular biology, bioinformatics, and drug discovery research.
-- **Medical Robotics:** Robotics, automation, surgical robotics concepts, and simulation.
-- **Nanotechnology:** Nanomaterials, nanomedicine, and future medical applications.
-- **Quantum Computing:** Quantum algorithms, quantum simulations, and computational research.
+Explore an integrated ecosystem spanning healthcare systems, AI/ML/DL/NLP, scientific computing, biology, genetics, genomics, biotechnology, medicine, neuroscience, BCI, medical imaging, robotics, nanotechnology, quantum information, semiconductors, cloud infrastructure, cybersecurity, research operations and company building.
 
-## Current Development Projects
+**MADIVERSE** is the broader proposed healthcare, research and engineering ecosystem. **QMI** is its scientific-intelligence track: literature discovery, evidence extraction, knowledge graphs, research-gap analysis, hypothesis support, computational experiments, reproducibility and expert-reviewed workflows.
 
-1. **MADIverse Healthcare Platform** — Healthcare software development and patient-service prototypes.
-2. **JARVES AI** — An AI-powered healthcare companion concept.
-3. **Medical AI** — Educational machine learning and medical data research prototypes.
-4. **Computer Science Foundations** — Programming, Python, Java, algorithms, and software engineering.
+QMI will progress from evaluating existing models, to evidence-grounded retrieval applications, specialist model adaptation when justified, and only later assessing the feasibility of independent foundation-model training. Model use, fine-tuning, pretraining from scratch and owning a complete AI product are distinct activities.
 
-## Learning & Development Roadmap
+## Learning standard
 
-This repository will evolve through structured lessons and practical development:
+Every lesson should include prerequisites, continuity, clear Hindi explanations with English technical terms, scientific and mathematical foundations, worked examples, practical tasks, exact file paths and commands, learner-written code, test cases, debugging, retesting, research resources, documentation, founder/product decisions and assessment.
 
-- Programming Fundamentals
-- Python and Java Development
-- Data Structures and Algorithms
-- Database Management
-- Backend and Full-Stack Development
-- Artificial Intelligence and Machine Learning
-- Healthcare Software Architecture
-- Medical Research and Bioinformatics
-- Robotics and Advanced Computing
+**Practical rule:** the learner writes the assigned implementation. The mentor reviews it, designs tests, explains defects and retests revised work. A test is marked executed only when execution evidence exists.
 
-## Development Approach
+## Repository map
 
-- Learn from fundamentals to advanced engineering.
-- Build practical laptop-based prototypes and simulations.
-- Maintain clean, documented, and version-controlled code.
-- Explore research papers, scientific resources, and open-source technologies.
-- Develop projects incrementally and publish progress on GitHub.
+```text
+.
+├── README.md
+├── CONTRIBUTING.md
+├── SECURITY.md
+├── CODE_OF_CONDUCT.md
+├── pyproject.toml
+├── docs/
+├── projects/
+│   └── madi_verse_start.py
+├── tests/
+└── .github/
+    └── workflows/
+```
 
-## Important Note
+Planned areas include `curriculum/`, `research/`, `src/madiverse/`, `data/`, `presentations/` and `business/`. Add these as real work requires them; avoid empty scaffolding.
 
-MADIverse is currently an independent learning, research, and prototype-development initiative. Its medical AI and healthcare projects are educational and experimental, not validated clinical products. Medical decisions and patient care require qualified healthcare professionals and appropriate regulatory approval.
+## Getting started
 
-**Vision:** Engineering technology for a better healthcare and research future.
+Requires Python 3.11+ and Git.
 
-**Founder & Developer:** Darshit Devmurari
+Run the existing introductory exercise:
+
+```bash
+python projects/madi_verse_start.py
+```
+
+Set up development checks:
+
+```bash
+python -m venv .venv
+# Windows PowerShell: .venv\\Scripts\\Activate.ps1
+# macOS/Linux: source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -e ".[dev]"
+pytest
+ruff check .
+```
+
+## Research, safety and security
+
+Use public, synthetic or properly de-identified data with clear permissions. Never commit secrets, patient identifiers, private medical records or confidential datasets. Record data provenance, methods, environment, metrics and limitations. See [Research Integrity & Safety](docs/RESEARCH_INTEGRITY_AND_SAFETY.md), [Contributing](CONTRIBUTING.md) and [Security](SECURITY.md).
+
+Current medical, biological, genetic, neuroscience and device work is educational or exploratory unless explicitly validated otherwise. Prototypes are not for diagnosis, treatment, triage or clinical decisions. Human/animal studies, wet-lab work, pathogen handling, gene editing, surgery, tissue work and device deployment require qualified professionals, institutional approvals, ethics/biosafety controls and applicable regulatory authorization. Clinicians remain accountable for care.
+
+Brain preservation does not establish recoverable consciousness or revival; DNA does not encode autobiographical memories or personality; whole-brain emulation and a living human brain operating a robot are not established capabilities; quantum computing does not imply human-like thought or guaranteed medical discoveries.
+
+## Status and licensing
+
+The initial repository contained a README and one introductory Python script. The roadmap describes intended work, not completed products or validated research. A software license has not been selected; do not infer permission to reuse, redistribute or commercially exploit repository contents until a license is explicitly added.
+
+See [Program Charter](docs/PROGRAM_CHARTER.md), [15-Year Roadmap](docs/15_YEAR_ROADMAP.md), [Repository Architecture](docs/REPOSITORY_ARCHITECTURE.md) and [Learning & Assessment](docs/LEARNING_AND_ASSESSMENT.md).
