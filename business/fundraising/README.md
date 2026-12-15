@@ -1,0 +1,1 @@
+Grant and fundraising research, budgets, pitch drafts and due-diligence materials. Funding is not assumed or promised.
