@@ -1,0 +1,1 @@
+Invention notes, ownership questions, prior-art searches and licensing research. Seek qualified legal advice for legal decisions.
